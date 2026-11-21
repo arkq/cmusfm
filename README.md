@@ -3,6 +3,28 @@ SPDX-FileCopyrightText: 2014-2026 Arkadiusz Bokowy and contributors
 SPDX-License-Identifier: GPL-3.0-or-later
 -->
 
+> [!IMPORTANT]
+>
+> This is a hobby project in maintenance mode. I do not use it regularly anymore.
+>
+> I do not have a [Last.fm Pro][] subscription. Because of that, the included API key will
+> stop working for the scrobbler on 1st December. If there are people who wish this project
+> to continue working beyond that date, I am accepting sponsorships via [my GitHub Sponsors
+> profile][] so I can raise the $50 needed for an annual subscription.
+>
+> However, there are no guarantees that someone else will not use my API key with other products
+> after the subscription is active, because the key is included in this open-source project.
+> I have written to Last.fm support with a question about how open-source scrobblers are expected
+> to handle this situation. I will share information about their response here as soon as I
+> receive it.
+>
+> The transition is described in Last.fm's public post: [API keys will require Pro from 1st
+> December][].
+
+[Last.fm Pro]: https://www.last.fm/pro
+[API keys will require Pro from 1st December]: https://support.last.fm/t/api-keys-will-require-pro-from-1st-december/12103
+[my GitHub Sponsors profile]: https://github.com/sponsors/arkq
+
 # cmusfm
 
 [Last.fm](http://www.last.fm/) standalone scrobbler for the [cmus](https://cmus.github.io/) music player.
