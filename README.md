@@ -20,9 +20,17 @@ SPDX-License-Identifier: GPL-3.0-or-later
 >
 > The transition is described in Last.fm's public post: [API keys will require Pro from 1st
 > December][].
+>
+> UPDATE:
+>
+> Fortunately, for this project at least, [Last.fm][] has changed some of its API policies.
+> [Paid subscription will not be required to use scrobbling][], so this project will not stop
+> working after 1st December.
 
+[Last.fm]: http://www.last.fm/
 [Last.fm Pro]: https://www.last.fm/pro
-[API keys will require Pro from 1st December]: https://support.last.fm/t/api-keys-will-require-pro-from-1st-december/12103
+[API keys will require Pro from 1st December]: https://support.last.fm/t/api-keys-will-require-pro-from-1st-december/121030
+[Paid subscription will not be required to use scrobbling]: https://support.last.fm/t/api-update-pro-will-not-be-required-to-use-scrobbling-methods/121188
 [my GitHub Sponsors profile]: https://github.com/sponsors/arkq
 
 # cmusfm
